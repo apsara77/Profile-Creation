@@ -1,0 +1,171 @@
+/* OUTER BACKGROUND */
+body {
+  margin: 0;
+  background-color: #000000;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #ffffff;
+}
+
+/* CENTER PAGE */
+.container {
+  width: 60%;
+  margin: 40px auto;
+  background-color: #111111;
+  padding: 30px 50px;
+}
+
+/* TOP BAR */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 15px;
+  color: #aaaaaa;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+nav a {
+  text-decoration: none;
+  color: #cccccc;
+  margin: 0 6px;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+/* HERO BOX */
+.hero {
+  border: 2px solid #ffffff;
+  padding: 45px;
+  text-align: center;
+  margin: 20px 0 60px 0;
+}
+
+.hero h1 {
+  color: #bbbbbb;
+  font-size: 32px;
+  margin: 0;
+}
+
+/* SECTION COMMON */
+.section {
+  margin: 70px 0;
+  text-align: center;
+}
+
+/* RED TITLE (keep same structure) */
+.red-title {
+  color: #ffffff;
+  font-size: 44px;
+  margin-bottom: 5px;
+}
+
+/* BLACK TITLE */
+.black-title {
+  font-size: 40px;
+  margin-bottom: 5px;
+  color: #ffffff;
+}
+
+/* SMALL UNDERLINE */
+.small-line-red,
+.small-line-black {
+  width: 85px;
+  height: 2px;
+  background-color: #ffffff;
+  margin: 10px auto 30px auto;
+}
+
+/* PARAGRAPH BLOCK */
+.light-text {
+  width: 65%;
+  margin: auto;
+  text-align: left;
+  color: #bbbbbb;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+/* SINGLE LINE */
+.line {
+  width: 65%;
+  height: 2px;
+  background-color: #ffffff;
+  margin: 25px auto;
+}
+
+/* DOUBLE LINE */
+.double-line {
+  width: 65%;
+  border-top: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  height: 6px;
+  margin: 40px auto;
+}
+
+/* LIST BLOCK */
+.edu-list,
+.skill-list {
+  width: 65%;
+  margin: auto;
+  text-align: left;
+  color: #bbbbbb;
+  line-height: 1.8;
+}
+
+/* CONTACT FORM */
+.contact-form {
+  width: 320px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 6px;
+  border: 1px solid #ffffff;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.contact-form button {
+  width: 100px;
+  margin: 10px auto;
+  padding: 5px;
+  background: #ffffff;
+  color: #000000;
+  border: none;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.footer p {
+  color: #aaaaaa;
+}
+
+.top {
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+}
